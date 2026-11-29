@@ -1,0 +1,54 @@
+name: Android Build
+
+# Läuft bei jedem Push (das Ergebnis erscheint auch im Pull Request).
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 25
+
+      - uses: gradle/actions/setup-gradle@v5
+
+      - name: Tests und Debug-APK bauen
+        run: |
+          set -o pipefail
+          chmod +x gradlew
+          ./gradlew testDebugUnitTest assembleDebug --stacktrace 2>&1 | tee build.log
+
+      - name: Fehler als Annotations melden
+        if: failure()
+        run: python3 .github/scripts/annotate.py build.log
+
+      - name: Testergebnis melden
+        if: success()
+        run: |
+          python3 - <<'EOF'
+          import glob, xml.etree.ElementTree as ET
+          tests = failures = 0
+          for f in glob.glob("app/build/test-results/testDebugUnitTest/*.xml"):
+              r = ET.parse(f).getroot()
+              tests += int(r.get("tests", 0))
+              failures += int(r.get("failures", 0)) + int(r.get("errors", 0))
+          print(f"::notice::Build OK - {tests} Unit-Tests, {failures} fehlgeschlagen")
+          EOF
+
+      - name: APK hochladen
+        if: success()
+        uses: actions/upload-artifact@v6
+        with:
+          name: arbeitszeiterfassung-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          retention-days: 30
