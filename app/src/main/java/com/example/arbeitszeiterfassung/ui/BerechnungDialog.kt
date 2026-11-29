@@ -45,6 +45,7 @@ fun BerechnungDialog(
                     "(wenn Abwesenheiten von Sollstunden abgezogen werden)",
                     color = AppFarben.Grau,
                     fontSize = 15.sp,
+                    lineHeight = 19.sp,
                     textAlign = TextAlign.Center,
                 )
             }
@@ -86,13 +87,14 @@ fun BerechnungDialog(
                         "Arbeitstage = ${ergebnis.kalendertage} − ${ergebnis.abwesenheitstage} = ${ergebnis.arbeitstage}",
                     )
                     Rechnung(
-                        "Sollstunden = ((${ergebnis.arbeitstage} : 7) × ${z(woche)}) − " +
-                            "((${z(woche)} : $teiler) × ${ergebnis.bezahlteAbwesenheitstage})",
+                        "Sollstunden = ((${ergebnis.arbeitstage} : 7) × ${z(woche)})\n" +
+                            "     − ((${z(woche)} : $teiler) × ${ergebnis.bezahlteAbwesenheitstage})",
                     )
                     Rechnung("Sollstunden = ${z(anteil)} − ${z(abzug)} = ${z(ergebnis.sollStunden)}")
                     Rechnung(
-                        "Saldo = ${z(ergebnis.istStunden)} − ${z(ergebnis.sollStunden)} + " +
-                            "${z(ergebnis.saldoVormonat)} − ${z(ergebnis.bezahlteUeberstunden)} = ${z(ergebnis.saldo)}",
+                        "Saldo = ${z(ergebnis.istStunden)} − ${z(ergebnis.sollStunden)}\n" +
+                            "     + ${z(ergebnis.saldoVormonat)} − ${z(ergebnis.bezahlteUeberstunden)}" +
+                            " = ${z(ergebnis.saldo)}",
                     )
                 }
             }

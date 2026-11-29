@@ -250,7 +250,7 @@ private fun Kopfbereich(
             // Links: Arbeitgeber und Beginn der Aufzeichnung
             Column(
                 Modifier
-                    .weight(0.44f)
+                    .weight(0.46f)
                     .fillMaxHeight()
                     .background(AppFarben.KopfFlaeche)
             ) {
@@ -259,6 +259,7 @@ private fun Kopfbereich(
                         .fillMaxWidth()
                         .background(AppFarben.KopfTitel)
                         .clickable(onClick = onArbeitgeber)
+                        .heightIn(min = 40.dp)
                         .padding(start = 8.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
@@ -266,18 +267,21 @@ private fun Kopfbereich(
                         daten.arbeitgeber.name.ifBlank { "Arbeitgeber" },
                         color = AppFarben.Grau,
                         fontWeight = FontWeight.Bold,
-                        fontSize = 17.sp,
-                        maxLines = 1,
+                        fontSize = 15.sp,
+                        lineHeight = 17.sp,
+                        maxLines = 2,
                         overflow = TextOverflow.Ellipsis,
-                        modifier = Modifier.weight(1f),
+                        modifier = Modifier
+                            .weight(1f)
+                            .padding(vertical = 4.dp),
                     )
                     Icon(
                         painterResource(R.drawable.ic_werkzeug),
                         contentDescription = "Arbeitgeber bearbeiten",
                         tint = AppFarben.Grau,
                         modifier = Modifier
-                            .padding(10.dp)
-                            .size(20.dp),
+                            .padding(horizontal = 6.dp, vertical = 10.dp)
+                            .size(18.dp),
                     )
                 }
                 Column(
@@ -307,31 +311,32 @@ private fun Kopfbereich(
             // Rechts: Monat und Summen
             Column(
                 Modifier
-                    .weight(0.56f)
+                    .weight(0.54f)
                     .fillMaxHeight()
                     .background(AppFarben.KopfFlaeche)
             ) {
                 Row(
                     Modifier
                         .fillMaxWidth()
-                        .background(AppFarben.KopfTitel),
+                        .background(AppFarben.KopfTitel)
+                        .heightIn(min = 40.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    IconButton(onClick = { onMonatWechseln(monat.minusMonths(1)) }, modifier = Modifier.size(40.dp)) {
+                    IconButton(onClick = { onMonatWechseln(monat.minusMonths(1)) }, modifier = Modifier.size(36.dp)) {
                         Icon(painterResource(R.drawable.ic_zurueck_monat), "Vorheriger Monat", tint = AppFarben.Grau)
                     }
                     Text(
                         Datumstexte.monatJahr(monat),
                         color = AppFarben.Grau,
                         fontWeight = FontWeight.Bold,
-                        fontSize = 17.sp,
+                        fontSize = 15.sp,
                         textAlign = TextAlign.Center,
                         maxLines = 1,
                         modifier = Modifier
                             .weight(1f)
                             .clickable { onMonatWechseln(YearMonth.now()) },
                     )
-                    IconButton(onClick = { onMonatWechseln(monat.plusMonths(1)) }, modifier = Modifier.size(40.dp)) {
+                    IconButton(onClick = { onMonatWechseln(monat.plusMonths(1)) }, modifier = Modifier.size(36.dp)) {
                         Icon(painterResource(R.drawable.ic_weiter_monat), "Nächster Monat", tint = AppFarben.Grau)
                     }
                 }

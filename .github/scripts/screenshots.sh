@@ -38,7 +38,11 @@ suche_und_tippe() {
 }
 
 starten() {
-  adb shell am start -W -n "$PKG/.MainActivity"
+  for i in 1 2 3 4 5 6; do
+    if adb shell am start -W -n "$PKG/.MainActivity" | grep -q "Status: ok"; then break; fi
+    echo "Start fehlgeschlagen, neuer Versuch in 5 s"
+    sleep 5
+  done
   sleep 4
   echo "Prozess: $(adb shell pidof $PKG || echo 'läuft NICHT')"
 }
@@ -108,12 +112,23 @@ sleep 2
 shot 10-teilen
 adb shell input keyevent KEYCODE_BACK
 adb exec-out run-as $PKG cat cache/berichte/Arbeitszeitnachweis_2026-10.pdf > "$OUT/Arbeitszeitnachweis_2026-10.pdf"
-adb exec-out run-as $PKG cat cache/berichte/Arbeitszeitnachweis_2026-10.csv > "$OUT/Arbeitszeitnachweis_2026-10.csv"
 
 # 7) Bezahlte Überstunden
 tippe "Bezahlte Überstunden"
 shot 11-ueberstunden
 tippe "Abbrechen"
+
+# CSV-Export über das Menü
+tippe "Weitere Optionen"
+tippe "Monatsreport als CSV teilen"
+sleep 2
+adb shell input keyevent KEYCODE_BACK
+adb exec-out run-as $PKG cat cache/berichte/Arbeitszeitnachweis_2026-10.csv > "$OUT/Arbeitszeitnachweis_2026-10.csv"
+
+# Monat vor Beginn der Aufzeichnung
+tippe "Vorheriger Monat"
+shot 11b-vor-beginn
+tippe "Nächster Monat"
 
 # 8) Einstellungen
 tippe "Einstellungen"
