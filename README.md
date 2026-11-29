@@ -2,6 +2,12 @@
 
 Persönliche Arbeitszeiterfassung für Android. Nachbau einer älteren App, deren Berechnung über einen inzwischen abgeschalteten Server lief. Diese Version rechnet komplett lokal und braucht kein Internet.
 
+| Monatsansicht | Tag bearbeiten | Berechnung | Einstellungen |
+|---|---|---|---|
+| ![Monatsansicht](docs/screenshots/monatsansicht.png) | ![Tag bearbeiten](docs/screenshots/tag-bearbeiten.png) | ![Berechnung](docs/screenshots/berechnung.png) | ![Einstellungen](docs/screenshots/einstellungen.png) |
+
+<sub>Screenshots mit Beispieldaten aus dem automatischen Emulator-Test.</sub>
+
 ## Funktionen
 
 - **Monatsansicht**: Arbeitgeber, Beginn der Aufzeichnung, Soll-Stunden, Ist-Stunden, Saldo Vormonat, Saldo und bezahlte Überstunden. Darunter alle Tage des Monats mit Arbeitszeit, Pause und Tagessaldo.
@@ -24,6 +30,8 @@ Tagessaldo  = Arbeitszeit des Tages − Wochenarbeitszeit ÷ 5
 
 Beispiel Oktober 2026 bei 20 h/Woche und einem Feiertag:
 `(31 ÷ 7) × 20 − (20 ÷ 5) × 1 = 84,57 h`
+
+**Wichtig:** Urlaub und Krankheit zählen pro *Kalendertag* (jeweils Wochenarbeitszeit ÷ 7). Für eine ganze Urlaubs- oder Krankheitswoche daher auch Samstag und Sonntag eintragen, sonst fehlen Stunden im Saldo.
 
 Die Sollstunden zählen ab dem eingestellten „Beginn der Aufzeichnung“. Ein Saldo aus der Zeit davor kann als „Saldo-Übertrag“ eingetragen werden. Der Teiler 5 lässt sich unter „Arbeitstage pro Woche“ ändern.
 
