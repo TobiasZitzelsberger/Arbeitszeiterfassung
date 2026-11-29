@@ -37,11 +37,33 @@ suche_und_tippe() {
   echo "WARNUNG: '$1' auch nach Scrollen nicht gefunden"
 }
 
-starten() { adb shell am start -W -n "$PKG/.MainActivity" > /dev/null; sleep 3; }
+starten() {
+  adb shell am start -W -n "$PKG/.MainActivity"
+  sleep 4
+  echo "Prozess: $(adb shell pidof $PKG || echo 'läuft NICHT')"
+}
 beenden() { adb shell am force-stop "$PKG"; }
 
+# Gesamte Ausgabe mitschreiben
+exec > >(tee -a "$OUT/ablauf.log") 2>&1
+
 echo "Systemsprache: $(adb shell getprop persist.sys.locale) / $(adb shell getprop ro.product.locale)"
-adb install -r app/build/outputs/apk/debug/app-debug.apk
+ls -la app/build/outputs/apk/debug/ || true
+
+# Warten, bis Paketmanager und Launcher wirklich bereit sind
+for i in $(seq 1 30); do
+  adb shell pm path android > /dev/null 2>&1 && break
+  sleep 5
+done
+adb shell input keyevent 82   # Bildschirm entsperren
+sleep 10
+
+for i in 1 2 3 4 5; do
+  if adb install -r -t app/build/outputs/apk/debug/app-debug.apk; then break; fi
+  echo "Installation fehlgeschlagen, neuer Versuch in 10 s"
+  sleep 10
+done
+adb shell pm path "$PKG" || echo "Paket ist NICHT installiert"
 
 # 1) Erster Start ohne Daten
 starten
@@ -52,6 +74,7 @@ beenden
 python3 .github/scripts/beispieldaten.py > /tmp/daten.json
 adb push /tmp/daten.json /data/local/tmp/daten.json > /dev/null
 adb shell "run-as $PKG sh -c 'mkdir -p files && cat > files/arbeitszeit.json' < /data/local/tmp/daten.json"
+echo "Datei in der App: $(adb shell run-as $PKG ls -l files/ 2>&1)"
 
 starten
 shot 02-november
@@ -84,8 +107,8 @@ tippe "Monatsreport teilen"
 sleep 2
 shot 10-teilen
 adb shell input keyevent KEYCODE_BACK
-adb shell "run-as $PKG cat cache/berichte/Arbeitszeitnachweis_2026-10.pdf" > "$OUT/Arbeitszeitnachweis_2026-10.pdf"
-adb shell "run-as $PKG cat cache/berichte/Arbeitszeitnachweis_2026-10.csv" > "$OUT/Arbeitszeitnachweis_2026-10.csv" 2>/dev/null
+adb exec-out run-as $PKG cat cache/berichte/Arbeitszeitnachweis_2026-10.pdf > "$OUT/Arbeitszeitnachweis_2026-10.pdf"
+adb exec-out run-as $PKG cat cache/berichte/Arbeitszeitnachweis_2026-10.csv > "$OUT/Arbeitszeitnachweis_2026-10.csv"
 
 # 7) Bezahlte Überstunden
 tippe "Bezahlte Überstunden"
@@ -114,7 +137,8 @@ shot 15-format-sortierung
 beenden
 starten
 shot 16-nach-neustart
-adb shell "run-as $PKG cat files/arbeitszeit.json" > "$OUT/arbeitszeit-gespeichert.json"
+adb exec-out run-as $PKG cat files/arbeitszeit.json > "$OUT/arbeitszeit-gespeichert.json"
 
-adb logcat -d -s AndroidRuntime:E Arbeitszeit:* > "$OUT/logcat.txt" 2>&1
+adb logcat -d -b crash > "$OUT/logcat-absturz.txt" 2>&1
+adb logcat -d '*:E' | tail -300 > "$OUT/logcat-fehler.txt" 2>&1
 echo "Fertig"
