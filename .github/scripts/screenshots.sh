@@ -60,6 +60,14 @@ for i in $(seq 1 30); do
   sleep 5
 done
 adb shell input keyevent 82   # Bildschirm entsperren
+# Animationen aus (mit Wiederholung, falls das System noch startet)
+for i in 1 2 3 4 5 6; do
+  adb shell settings put global window_animation_scale 0 \
+    && adb shell settings put global transition_animation_scale 0 \
+    && adb shell settings put global animator_duration_scale 0 \
+    && break
+  sleep 10
+done
 sleep 10
 
 for i in 1 2 3 4 5; do

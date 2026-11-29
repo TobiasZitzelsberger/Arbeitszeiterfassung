@@ -1,8 +1,8 @@
 name: Android Build
 
+# Läuft bei jedem Push (das Ergebnis erscheint auch im Pull Request).
 on:
   push:
-  pull_request:
   workflow_dispatch:
 
 permissions:
