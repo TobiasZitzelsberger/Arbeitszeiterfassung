@@ -47,7 +47,7 @@ jobs:
 
       - name: APK hochladen
         if: success()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: arbeitszeiterfassung-debug-apk
           path: app/build/outputs/apk/debug/*.apk

@@ -1,0 +1,120 @@
+#!/usr/bin/env bash
+# Klickt sich im Emulator durch die App und speichert Screenshots in ./screenshots
+set -uo pipefail
+
+PKG=com.example.arbeitszeiterfassung
+OUT=screenshots
+mkdir -p "$OUT"
+
+shot() { sleep 1.5; adb exec-out screencap -p > "$OUT/$1.png"; echo "Screenshot $1"; }
+
+tippe() {
+  adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1
+  adb pull /sdcard/ui.xml /tmp/ui.xml > /dev/null 2>&1
+  local pos
+  if pos=$(python3 .github/scripts/finde.py /tmp/ui.xml "$1"); then
+    adb shell input tap $pos
+    sleep 1.5
+  else
+    echo "WARNUNG: '$1' nicht gefunden"
+    cp /tmp/ui.xml "$OUT/ui-fehlt-$(echo "$1" | tr -c 'a-zA-Z0-9' '_').xml"
+  fi
+}
+
+# Scrollt langsam nach unten, bis das Element sichtbar ist, und tippt es an
+suche_und_tippe() {
+  for i in 1 2 3 4 5 6 7 8; do
+    adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1
+    adb pull /sdcard/ui.xml /tmp/ui.xml > /dev/null 2>&1
+    if pos=$(python3 .github/scripts/finde.py /tmp/ui.xml "$1" 2>/dev/null); then
+      adb shell input tap $pos
+      sleep 1.5
+      return 0
+    fi
+    adb shell input swipe 540 1800 540 1200 800
+    sleep 1
+  done
+  echo "WARNUNG: '$1' auch nach Scrollen nicht gefunden"
+}
+
+starten() { adb shell am start -W -n "$PKG/.MainActivity" > /dev/null; sleep 3; }
+beenden() { adb shell am force-stop "$PKG"; }
+
+echo "Systemsprache: $(adb shell getprop persist.sys.locale) / $(adb shell getprop ro.product.locale)"
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+
+# 1) Erster Start ohne Daten
+starten
+shot 01-erststart
+beenden
+
+# 2) Beispieldaten einspielen
+python3 .github/scripts/beispieldaten.py > /tmp/daten.json
+adb push /tmp/daten.json /data/local/tmp/daten.json > /dev/null
+adb shell "run-as $PKG sh -c 'mkdir -p files && cat > files/arbeitszeit.json' < /data/local/tmp/daten.json"
+
+starten
+shot 02-november
+
+# 3) Oktober (wie in der alten App)
+tippe "Vorheriger Monat"
+shot 03-oktober-anfang
+for i in 1 2 3 4; do adb shell input swipe 540 2000 540 600 1500; sleep 1; done
+shot 04-oktober-ende
+
+# 4) Tag bearbeiten
+suche_und_tippe "Freitag, 23. Oktober 2026"
+shot 05-tag-dialog
+tippe "Beginn"
+shot 06-uhrzeit
+tippe "Abbrechen"
+tippe "Abbrechen"
+
+# 5) Berechnung
+tippe "Weitere Optionen"
+shot 07-menue
+tippe "Berechnung"
+shot 08-berechnung
+adb shell input swipe 540 1700 540 700 400
+shot 09-berechnung-unten
+tippe "Schließen"
+
+# 6) Monatsreport (PDF) erzeugen und teilen
+tippe "Monatsreport teilen"
+sleep 2
+shot 10-teilen
+adb shell input keyevent KEYCODE_BACK
+adb shell "run-as $PKG cat cache/berichte/Arbeitszeitnachweis_2026-10.pdf" > "$OUT/Arbeitszeitnachweis_2026-10.pdf"
+adb shell "run-as $PKG cat cache/berichte/Arbeitszeitnachweis_2026-10.csv" > "$OUT/Arbeitszeitnachweis_2026-10.csv" 2>/dev/null
+
+# 7) Bezahlte Überstunden
+tippe "Bezahlte Überstunden"
+shot 11-ueberstunden
+tippe "Abbrechen"
+
+# 8) Einstellungen
+tippe "Einstellungen"
+shot 12-einstellungen
+adb shell input swipe 540 1900 540 500 400
+shot 13-einstellungen-unten
+tippe "Beginn der Aufzeichnung"
+shot 14-datum
+tippe "Abbrechen"
+adb shell input keyevent KEYCODE_BACK
+sleep 1
+
+# 9) Stunden:Minuten-Format und umgekehrte Sortierung
+tippe "Einstellungen"
+tippe "Dezimalformat der Stundenanzeige"
+tippe "Umgekehrte Sortierung der Tagesliste"
+adb shell input keyevent KEYCODE_BACK
+shot 15-format-sortierung
+
+# 10) Gespeicherte Daten nach Neustart
+beenden
+starten
+shot 16-nach-neustart
+adb shell "run-as $PKG cat files/arbeitszeit.json" > "$OUT/arbeitszeit-gespeichert.json"
+
+adb logcat -d -s AndroidRuntime:E Arbeitszeit:* > "$OUT/logcat.txt" 2>&1
+echo "Fertig"
