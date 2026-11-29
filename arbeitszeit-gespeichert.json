@@ -1,0 +1,280 @@
+{
+  "format": "arbeitszeiterfassung",
+  "version": 1,
+  "eingerichtet": true,
+  "arbeitgeber": {
+    "name": "Metzgerei Muster",
+    "wochenarbeitszeit": 20,
+    "tageProWoche": 5,
+    "beginnDerAufzeichnung": "2026-10-01",
+    "startSaldo": 51.9
+  },
+  "anzeige": {
+    "vollerName": "Erika Mustermann",
+    "programmansicht": "AKTUELLER_MONAT",
+    "erweiterterTagessaldo": true,
+    "dezimalformat": false,
+    "umgekehrteSortierung": true
+  },
+  "zuletztAngezeigt": "2026-10",
+  "bezahlteUeberstunden": {},
+  "eintraege": [
+    {
+      "datum": "2026-10-01",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-02",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-03",
+      "typ": "FEIERTAG"
+    },
+    {
+      "datum": "2026-10-06",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-07",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-08",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-09",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-10",
+      "typ": "ARBEIT",
+      "beginn": "07:00",
+      "ende": "14:30",
+      "pauseMinuten": 30
+    },
+    {
+      "datum": "2026-10-13",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-14",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-15",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-16",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-17",
+      "typ": "ARBEIT",
+      "beginn": "07:00",
+      "ende": "14:30",
+      "pauseMinuten": 30
+    },
+    {
+      "datum": "2026-10-20",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-21",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-22",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-23",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-24",
+      "typ": "ARBEIT",
+      "beginn": "07:00",
+      "ende": "14:30",
+      "pauseMinuten": 30
+    },
+    {
+      "datum": "2026-10-26",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:15"
+    },
+    {
+      "datum": "2026-10-27",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-28",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-29",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-30",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-10-31",
+      "typ": "ARBEIT",
+      "beginn": "07:00",
+      "ende": "14:30",
+      "pauseMinuten": 30
+    },
+    {
+      "datum": "2026-11-03",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-11-05",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-11-06",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-11-07",
+      "typ": "ARBEIT",
+      "beginn": "07:00",
+      "ende": "14:30",
+      "pauseMinuten": 30
+    },
+    {
+      "datum": "2026-11-10",
+      "typ": "URLAUB"
+    },
+    {
+      "datum": "2026-11-11",
+      "typ": "URLAUB"
+    },
+    {
+      "datum": "2026-11-12",
+      "typ": "URLAUB"
+    },
+    {
+      "datum": "2026-11-13",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-11-14",
+      "typ": "ARBEIT",
+      "beginn": "07:00",
+      "ende": "14:30",
+      "pauseMinuten": 30
+    },
+    {
+      "datum": "2026-11-17",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-11-18",
+      "typ": "KRANK"
+    },
+    {
+      "datum": "2026-11-19",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-11-20",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00",
+      "notiz": "Inventur"
+    },
+    {
+      "datum": "2026-11-21",
+      "typ": "ARBEIT",
+      "beginn": "07:00",
+      "ende": "14:30",
+      "pauseMinuten": 30
+    },
+    {
+      "datum": "2026-11-24",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-11-25",
+      "typ": "ARBEIT",
+      "beginn": "08:00",
+      "ende": "11:00"
+    },
+    {
+      "datum": "2026-11-26",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-11-27",
+      "typ": "ARBEIT",
+      "beginn": "08:30",
+      "ende": "13:00"
+    },
+    {
+      "datum": "2026-11-28",
+      "typ": "ARBEIT",
+      "beginn": "07:00",
+      "ende": "14:30",
+      "pauseMinuten": 30
+    }
+  ]
+}

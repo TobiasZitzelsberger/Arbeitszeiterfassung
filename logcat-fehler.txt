@@ -1,0 +1,300 @@
+11-29 14:40:06.927  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.927  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.927  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.928  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.928  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.928  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.928  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.928  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.928  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.928  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.928  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.930  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.930  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.930  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.930  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.930  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.930  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.930  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.933  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.933  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.933  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.934  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.934  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.934  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.934  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.934  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.934  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.934  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:06.935  7398  8141 E gs.intelligence: No package ID ff found for resource ID 0xffffffff.
+11-29 14:40:07.876  7454  7508 E Pay     : [SeTosMigration] payCapabilities gating flag: enabled [CONTEXT service_id=198 ]
+11-29 14:40:07.876  7454  7508 E Pay     : [SeTosMigration] payCapabilities RoW use_wallet: true, use_wallet_jp: false [CONTEXT service_id=198 ]
+11-29 14:40:08.064  7454  7508 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+11-29 14:40:08.153  3279  8194 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+11-29 14:40:08.169  3279  8194 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+11-29 14:40:10.109  3769  4001 E PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():268 Get empty configurations.
+11-29 14:40:10.183  3279  8194 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+11-29 14:40:10.184  3279  8194 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+11-29 14:40:11.177  7386  8160 E NanoAppLogging: Failed to begin contexthub communication
+11-29 14:40:11.272  7454  7553 E MDD     : FileGroupManager: Trying to add expired group enpromo-state-config.
+11-29 14:40:11.375  7454  7544 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+11-29 14:40:12.480  7386  8160 E NanoAppLogging: Failed to begin contexthub communication
+11-29 14:40:12.596  7454  7553 E MDD     : FileGroupManager: Trying to add expired group enpromo-state-config.
+11-29 14:40:12.658  7454  7543 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+11-29 14:40:13.058  2980  4037 E WifiService: Attempt to retrieve passpoint with invalid scanResult List
+11-29 14:40:13.076  3366  8480 E WifiScanner: listener does not exist
+11-29 14:40:15.808  2980  3012 E system_server: No package ID 7f found for resource ID 0x7f080107.
+11-29 14:40:15.808  2980  3012 E system_server: No package ID 7f found for resource ID 0x7f150560.
+11-29 14:40:20.517  2980  4037 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1080x2400 ROTATION_0}
+11-29 14:40:26.058  4109  4700 E SingleDataFileGroupPop: Failed to add file group 
+11-29 14:40:26.073  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.073  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.073  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.073  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.073  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.073  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.073  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.074  4109  4700 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@bc4532b} with executor MoreExecutors.directExecutor()
+11-29 14:40:26.074  4109  4700 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.android.libraries.mdi.download.gf.apply(Unknown Source:4)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.apps.tiktok.tracing.eo.apply(PG:2)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.common.util.concurrent.do.run(PG:4)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+11-29 14:40:26.074  4109  4700 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-29 14:40:26.074  4109  4700 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+11-29 14:40:26.074  4109  4700 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+11-29 14:40:26.074  4109  4700 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+11-29 14:40:26.074  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.074  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.074  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.074  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E SingleDataFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@b2f707} with executor MoreExecutors.directExecutor()
+11-29 14:40:26.083  4109  4700 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.android.libraries.mdi.download.gf.apply(Unknown Source:4)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.apps.tiktok.tracing.eo.apply(PG:2)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.common.util.concurrent.do.run(PG:4)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+11-29 14:40:26.083  4109  4700 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-29 14:40:26.083  4109  4700 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+11-29 14:40:26.083  4109  4700 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+11-29 14:40:26.083  4109  4700 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:26.083  4109  4700 E PhFileGroupPop: Failed to add file group 
+11-29 14:40:33.534  2919  2942 E BpfHandler: Unsupported protocol: 1
+11-29 14:40:34.574  7454  7553 E WakeLock: DG:service ** IS FORCE-RELEASED ON TIMEOUT **
+11-29 14:40:34.589  4109  4109 E A       : onError
+11-29 14:40:34.589  4109  4109 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+11-29 14:40:34.589  4109  4109 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+11-29 14:40:34.589  4109  4109 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+11-29 14:40:34.589  4109  4109 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-29 14:40:34.589  4109  4109 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-29 14:40:34.589  4109  4109 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+11-29 14:40:34.589  4109  4109 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+11-29 14:40:34.589  4109  4109 E A       : 	... 15 more
+11-29 14:40:34.589  4109  4109 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+11-29 14:40:34.589  4109  4109 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+11-29 14:40:34.589  4109  4109 E A       : 	... 12 more
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: Exception in upload method
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+11-29 14:40:34.589  4109  4451 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+11-29 14:40:34.626  3279  8680 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+11-29 14:40:34.631  3279  8680 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+11-29 14:40:35.046  7454  8676 E WorkSourceUtil: Could not find package: com.google.android.gms.westworld
+11-29 14:40:35.165  7454  7508 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+11-29 14:40:35.771  3279  8680 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+11-29 14:40:35.773  3279  8680 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+11-29 14:40:37.215  2980  3012 E system_server: No package ID 7f found for resource ID 0x7f080107.
+11-29 14:40:37.215  2980  3012 E system_server: No package ID 7f found for resource ID 0x7f150560.
+11-29 14:40:44.026  4109  4109 E A       : Task 255 failed or timed out. Client 18073369077230641 disconnecting from SearchService!
+11-29 14:40:44.026  4109  4109 E A       : java.util.concurrent.CancellationException: Task was cancelled.
+11-29 14:40:44.026  4109  4109 E A       : 	at com.google.common.util.concurrent.d.s(PG:3)
+11-29 14:40:44.026  4109  4109 E A       : 	at com.google.common.util.concurrent.d.get(PG:4)
+11-29 14:40:44.026  4109  4109 E A       : 	at com.google.common.util.concurrent.eb.a(PG:1)
+11-29 14:40:44.026  4109  4109 E A       : 	at com.google.common.util.concurrent.ci.r(PG:2)
+11-29 14:40:44.026  4109  4109 E A       : 	at com.google.common.util.concurrent.cb.run(PG:4)
+11-29 14:40:44.026  4109  4109 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ba.run(PG:1)
+11-29 14:40:44.026  4109  4109 E A       : 	at android.os.Handler.handleCallback(Handler.java:958)
+11-29 14:40:44.026  4109  4109 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-29 14:40:44.026  4109  4109 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
+11-29 14:40:44.026  4109  4109 E A       : 	at android.os.Looper.loop(Looper.java:294)
+11-29 14:40:44.026  4109  4109 E A       : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-29 14:40:44.026  4109  4109 E A       : 	at java.lang.reflect.Method.invoke(Native Method)
+11-29 14:40:44.026  4109  4109 E A       : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-29 14:40:44.026  4109  4109 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: PERIODIC background task MDD_CELLULAR_CHARGING_TASK was cancelled.
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.s(PG:3)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.get(PG:4)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.eb.a(PG:1)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.ci.r(PG:2)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.cb.run(PG:4)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.ae.run(PG:1)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.i.run(PG:2)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.p.run(PG:4)
+11-29 14:40:44.074  4109  4700 E BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:1012)
+11-29 14:40:44.076  4109  4109 E A       : Task 255 failed or timed out. Client 18073369077230647 disconnecting from SearchService!
+11-29 14:40:44.076  4109  4109 E A       : java.util.concurrent.CancellationException: Task was cancelled.
+11-29 14:40:44.076  4109  4109 E A       : 	at com.google.common.util.concurrent.d.s(PG:3)
+11-29 14:40:44.076  4109  4109 E A       : 	at com.google.common.util.concurrent.d.get(PG:4)
+11-29 14:40:44.076  4109  4109 E A       : 	at com.google.common.util.concurrent.eb.a(PG:1)
+11-29 14:40:44.076  4109  4109 E A       : 	at com.google.common.util.concurrent.ci.r(PG:2)
+11-29 14:40:44.076  4109  4109 E A       : 	at com.google.common.util.concurrent.cb.run(PG:4)
+11-29 14:40:44.076  4109  4109 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ba.run(PG:1)
+11-29 14:40:44.076  4109  4109 E A       : 	at android.os.Handler.handleCallback(Handler.java:958)
+11-29 14:40:44.076  4109  4109 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-29 14:40:44.076  4109  4109 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
+11-29 14:40:44.076  4109  4109 E A       : 	at android.os.Looper.loop(Looper.java:294)
+11-29 14:40:44.076  4109  4109 E A       : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+11-29 14:40:44.076  4109  4109 E A       : 	at java.lang.reflect.Method.invoke(Native Method)
+11-29 14:40:44.076  4109  4109 E A       : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+11-29 14:40:44.076  4109  4109 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: PERIODIC background task MDD_WIFI_CHARGING_TASK was cancelled.
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.s(PG:3)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.get(PG:4)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.eb.a(PG:1)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.ci.r(PG:2)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.cb.run(PG:4)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.ae.run(PG:1)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.i.run(PG:2)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.p.run(PG:4)
+11-29 14:40:44.127  4109  4700 E BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:1012)
+11-29 14:40:44.751  4109  4684 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1795963155384
+11-29 14:40:44.804  4109  7884 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1795963155383
+11-29 14:40:44.814  4109  4658 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1795963155381
+11-29 14:40:44.825  4109  4684 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1795963155382
+11-29 14:40:47.267  2980  3012 E system_server: No package ID 7f found for resource ID 0x7f080107.
+11-29 14:40:47.267  2980  3012 E system_server: No package ID 7f found for resource ID 0x7f150560.
+11-29 14:41:05.260  3950  4310 E HwDetectorWithState: a: 3
+11-29 14:41:05.268   405   405 E BpTransactionCompletedListener: Failed to transact (-32)
+11-29 14:41:08.680  2980  5445 E TaskPersister: File error accessing recents directory (directory doesn't exist?).

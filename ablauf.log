@@ -1,0 +1,36 @@
+Systemsprache: de-DE / en-US
+total 11660
+drwxr-xr-x 2 runner runner     4096 Nov 29 14:36 .
+drwxr-xr-x 3 runner runner     4096 Nov 29 14:36 ..
+-rw-r--r-- 1 runner runner 11924435 Nov 29 14:36 app-debug.apk
+-rw-r--r-- 1 runner runner      414 Nov 29 14:36 output-metadata.json
+cmd: Failure calling service input: Broken pipe (32)
+cmd: Can't find service: settings
+Performing Streamed Install
+Success
+package:/data/app/~~-IDCW9wEG2d2DGk0nBKQBQ==/com.example.arbeitszeiterfassung-GtxPPBpkMiz9QojZkgzUgA==/base.apk
+Prozess: 5328
+Screenshot 01-erststart
+/tmp/daten.json: 1 file pushed, 0 skipped. 41.6 MB/s (5314 bytes in 0.000s)
+Datei in der App: total 20
+-rw-rw-rw- 1 u0_a192 u0_a192 5314 2026-11-29 14:38 arbeitszeit.json
+-rw------- 1 u0_a192 u0_a192   24 2026-11-29 14:38 profileInstalled
+Prozess: 6226
+Screenshot 02-november
+Screenshot 03-oktober-anfang
+Screenshot 04-oktober-ende
+Screenshot 05-tag-dialog
+Screenshot 06-uhrzeit
+Screenshot 07-menue
+Screenshot 08-berechnung
+Screenshot 09-berechnung-unten
+Screenshot 10-teilen
+Screenshot 11-ueberstunden
+Screenshot 11b-vor-beginn
+Screenshot 12-einstellungen
+Screenshot 13-einstellungen-unten
+Screenshot 14-datum
+Screenshot 15-format-sortierung
+Prozess: 8908
+Screenshot 16-nach-neustart
+Fertig
