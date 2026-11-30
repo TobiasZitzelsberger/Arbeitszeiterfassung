@@ -54,11 +54,11 @@ fun BerechnungDialog(
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 Ueberschrift("Ermittlung der effektiven Arbeitstage")
                 Text("Arbeitstage =", color = AppFarben.GrauDunkel)
-                Formel("Kalendertage − Abwesenheitstage\n(Urlaub, Krank)")
+                Formel("Kalendertage − Abwesenheitstage\n(Krank)")
 
                 Ueberschrift("Ermittlung der Sollstunden eines Monats")
                 Text("Sollstunden =", color = AppFarben.GrauDunkel)
-                Formel("((Arbeitstage : 7) × Wochenarbeitszeit)\n− Bezahlte Abwesenheit\n(Feiertag, Sonderurlaub)")
+                Formel("((Arbeitstage : 7) × Wochenarbeitszeit)\n− Bezahlte Abwesenheit\n(Feiertag, Urlaub, Sonderurlaub)")
                 Text("Bezahlte Abwesenheit =", color = AppFarben.GrauDunkel)
                 Formel("(Wochenarbeitszeit : $teiler) × Tage")
 

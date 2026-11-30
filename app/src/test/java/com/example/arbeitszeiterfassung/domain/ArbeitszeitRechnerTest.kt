@@ -105,6 +105,19 @@ class ArbeitszeitRechnerTest {
     }
 
     @Test
+    fun `Urlaub zieht das Tagessoll ab - eine Woche Urlaub entspricht der Wochenarbeitszeit`() {
+        val rechner = ArbeitszeitRechner(Arbeitgeber(wochenarbeitszeit = 20.0, beginnDerAufzeichnung = LocalDate.of(2026, 11, 1)))
+        // Urlaub Montag bis Freitag, 9.–13.11.2026
+        val urlaub = (9..13).map { Tageseintrag(LocalDate.of(2026, 11, it), TagesTyp.URLAUB) }
+
+        val m = rechner.berechneMonat(YearMonth.of(2026, 11), urlaub, saldoVormonat = 0.0)
+
+        assertEquals(30, m.arbeitstage) // Kalendertage werden nicht mehr gekürzt
+        assertEquals(5, m.bezahlteAbwesenheitstage)
+        assertEquals(30 / 7.0 * 20.0 - 20.0, m.sollStunden, delta)
+    }
+
+    @Test
     fun `Sonderurlaub zaehlt wie Feiertag`() {
         val arbeitgeber = Arbeitgeber(wochenarbeitszeit = 40.0, beginnDerAufzeichnung = LocalDate.of(2026, 1, 1))
         val rechner = ArbeitszeitRechner(arbeitgeber)

@@ -21,9 +21,9 @@ Persönliche Arbeitszeiterfassung für Android. Nachbau einer älteren App, dere
 Wie in der ursprünglichen App („wenn Abwesenheiten von Sollstunden abgezogen werden“):
 
 ```
-Arbeitstage = Kalendertage − Abwesenheitstage (Urlaub, Krank)
+Arbeitstage = Kalendertage − Abwesenheitstage (Krank)
 Sollstunden = (Arbeitstage ÷ 7) × Wochenarbeitszeit
-              − (Wochenarbeitszeit ÷ 5) × bezahlte Abwesenheitstage (Feiertag, Sonderurlaub)
+              − (Wochenarbeitszeit ÷ 5) × bezahlte Abwesenheitstage (Feiertag, Urlaub, Sonderurlaub)
 Saldo       = Ist-Stunden − Sollstunden + Saldo Vormonat − bezahlte Überstunden
 Tagessaldo  = Arbeitszeit des Tages − Wochenarbeitszeit ÷ 5
 ```
@@ -31,7 +31,9 @@ Tagessaldo  = Arbeitszeit des Tages − Wochenarbeitszeit ÷ 5
 Beispiel Oktober 2026 bei 20 h/Woche und einem Feiertag:
 `(31 ÷ 7) × 20 − (20 ÷ 5) × 1 = 84,57 h`
 
-**Wichtig:** Urlaub und Krankheit zählen pro *Kalendertag* (jeweils Wochenarbeitszeit ÷ 7). Für eine ganze Urlaubs- oder Krankheitswoche daher auch Samstag und Sonntag eintragen, sonst fehlen Stunden im Saldo.
+**Urlaub** zieht pro Tag das Tagessoll ab (Wochenarbeitszeit ÷ Arbeitstage pro Woche). Urlaub deshalb nur an Tagen eintragen, an denen du sonst arbeiten würdest: Bei einer 5-Tage-Woche ergeben 5 Urlaubstage genau die Wochenarbeitszeit.
+
+**Krankheit** zählt wie in der alten App pro *Kalendertag* (Wochenarbeitszeit ÷ 7). Für eine ganze Krankheitswoche daher auch Samstag und Sonntag eintragen.
 
 Die Sollstunden zählen ab dem eingestellten „Beginn der Aufzeichnung“. Ein Saldo aus der Zeit davor kann als „Saldo-Übertrag“ eingetragen werden. Der Teiler 5 lässt sich unter „Arbeitstage pro Woche“ ändern.
 
