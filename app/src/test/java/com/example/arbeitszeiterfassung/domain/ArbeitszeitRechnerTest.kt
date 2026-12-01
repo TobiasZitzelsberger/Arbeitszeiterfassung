@@ -16,7 +16,7 @@ class ArbeitszeitRechnerTest {
         Tageseintrag(tag, TagesTyp.ARBEIT, LocalTime.parse(von), LocalTime.parse(bis), pause)
 
     @Test
-    fun `Beispielrechnung aus dem Dialog - April, 42h, 5 krank, 2 Feiertage`() {
+    fun `April, 42h, 5 krank, 2 Feiertage - alle Abwesenheiten ziehen das Tagessoll ab`() {
         val rechner = ArbeitszeitRechner(Arbeitgeber(wochenarbeitszeit = 42.0, beginnDerAufzeichnung = LocalDate.of(2026, 4, 1)))
         val eintraege = (6..10).map { Tageseintrag(LocalDate.of(2026, 4, it), TagesTyp.KRANK) } +
             listOf(3, 13).map { Tageseintrag(LocalDate.of(2026, 4, it), TagesTyp.FEIERTAG) }
@@ -24,9 +24,9 @@ class ArbeitszeitRechnerTest {
         val m = rechner.berechneMonat(YearMonth.of(2026, 4), eintraege, saldoVormonat = 0.0)
 
         assertEquals(30, m.kalendertage)
-        assertEquals(25, m.arbeitstage)
-        assertEquals(2, m.bezahlteAbwesenheitstage)
-        assertEquals(133.20, m.sollStunden, delta)
+        assertEquals(7, m.bezahlteAbwesenheitstage)
+        // (30 / 7) * 42 - (42 / 5) * 7 = 180 - 58,8 (alte App: 133,20, da Krank pro Kalendertag)
+        assertEquals(121.20, m.sollStunden, delta)
     }
 
     @Test
@@ -112,7 +112,19 @@ class ArbeitszeitRechnerTest {
 
         val m = rechner.berechneMonat(YearMonth.of(2026, 11), urlaub, saldoVormonat = 0.0)
 
-        assertEquals(30, m.arbeitstage) // Kalendertage werden nicht mehr gekürzt
+        assertEquals(30, m.kalendertage) // Kalendertage werden nicht gekürzt
+        assertEquals(5, m.bezahlteAbwesenheitstage)
+        assertEquals(30 / 7.0 * 20.0 - 20.0, m.sollStunden, delta)
+    }
+
+    @Test
+    fun `Krank zieht das Tagessoll ab - eine Woche krank entspricht der Wochenarbeitszeit`() {
+        val rechner = ArbeitszeitRechner(Arbeitgeber(wochenarbeitszeit = 20.0, beginnDerAufzeichnung = LocalDate.of(2026, 11, 1)))
+        // Krank Montag bis Freitag, 16.–20.11.2026
+        val krank = (16..20).map { Tageseintrag(LocalDate.of(2026, 11, it), TagesTyp.KRANK) }
+
+        val m = rechner.berechneMonat(YearMonth.of(2026, 11), krank, saldoVormonat = 0.0)
+
         assertEquals(5, m.bezahlteAbwesenheitstage)
         assertEquals(30 / 7.0 * 20.0 - 20.0, m.sollStunden, delta)
     }

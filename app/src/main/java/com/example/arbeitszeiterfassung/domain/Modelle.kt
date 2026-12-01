@@ -10,10 +10,7 @@ enum class Wirkung {
     /** Normaler Arbeitstag: zählt als Ist-Stunden. */
     KEINE,
 
-    /** Wird von den Kalendertagen abgezogen ("Abwesenheitstage", z. B. Krank). */
-    REDUZIERT_ARBEITSTAGE,
-
-    /** Zieht pro Tag das Tagessoll (Wochenarbeitszeit / Arbeitstage pro Woche) von den Sollstunden ab (Feiertag, Urlaub, Sonderurlaub). */
+    /** Zieht pro Tag das Tagessoll (Wochenarbeitszeit / Arbeitstage pro Woche) von den Sollstunden ab. */
     BEZAHLTE_ABWESENHEIT,
 }
 
@@ -25,7 +22,7 @@ enum class TagesTyp(
 ) {
     ARBEIT("Arbeit", "💼", Wirkung.KEINE, "Arbeitszeit mit Beginn, Ende und Pause"),
     URLAUB("Urlaub", "🏖️", Wirkung.BEZAHLTE_ABWESENHEIT, "Das Tagessoll wird abgezogen. Nur an Tagen eintragen, an denen du sonst arbeiten würdest."),
-    KRANK("Krank", "🤒", Wirkung.REDUZIERT_ARBEITSTAGE, "Wird von den Kalendertagen abgezogen"),
+    KRANK("Krank", "🤒", Wirkung.BEZAHLTE_ABWESENHEIT, "Das Tagessoll wird abgezogen. Nur an Tagen eintragen, an denen du sonst arbeiten würdest."),
     FEIERTAG("Feiertag", "🎉", Wirkung.BEZAHLTE_ABWESENHEIT, "Bezahlte Abwesenheit: das Tagessoll wird abgezogen"),
     SONDERURLAUB("Sonderurlaub", "🕊️", Wirkung.BEZAHLTE_ABWESENHEIT, "Bezahlte Freistellung, z. B. Todesfall: das Tagessoll wird abgezogen"),
 }
