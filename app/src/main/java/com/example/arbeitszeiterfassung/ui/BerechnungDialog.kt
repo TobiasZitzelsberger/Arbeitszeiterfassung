@@ -52,13 +52,9 @@ fun BerechnungDialog(
         },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
-                Ueberschrift("Ermittlung der effektiven Arbeitstage")
-                Text("Arbeitstage =", color = AppFarben.GrauDunkel)
-                Formel("Kalendertage − Abwesenheitstage\n(Urlaub, Krank)")
-
                 Ueberschrift("Ermittlung der Sollstunden eines Monats")
                 Text("Sollstunden =", color = AppFarben.GrauDunkel)
-                Formel("((Arbeitstage : 7) × Wochenarbeitszeit)\n− Bezahlte Abwesenheit\n(Feiertag, Sonderurlaub)")
+                Formel("((Kalendertage : 7) × Wochenarbeitszeit)\n− Bezahlte Abwesenheit\n(Urlaub, Krank, Feiertag, Sonderurlaub)")
                 Text("Bezahlte Abwesenheit =", color = AppFarben.GrauDunkel)
                 Formel("(Wochenarbeitszeit : $teiler) × Tage")
 
@@ -67,7 +63,7 @@ fun BerechnungDialog(
 
                 if (!ergebnis.vorBeginn) {
                     val woche = arbeitgeber.wochenarbeitszeit
-                    val anteil = ergebnis.arbeitstage / 7.0 * woche
+                    val anteil = ergebnis.kalendertage / 7.0 * woche
                     val abzug = arbeitgeber.tagessoll * ergebnis.bezahlteAbwesenheitstage
 
                     Ueberschrift("Rechnung für ${Datumstexte.monatJahr(ergebnis.monat)}")
@@ -79,15 +75,11 @@ fun BerechnungDialog(
                             fontSize = 13.sp,
                         )
                     }
-                    Wert("Abwesenheitstage:", ergebnis.abwesenheitstage.toString())
                     Wert("Bezahlte Abwesenheit:", ergebnis.bezahlteAbwesenheitstage.toString())
                     Wert("Wochenarbeitsstunden:", z(woche))
                     Spacer(Modifier.height(8.dp))
                     Rechnung(
-                        "Arbeitstage = ${ergebnis.kalendertage} − ${ergebnis.abwesenheitstage} = ${ergebnis.arbeitstage}",
-                    )
-                    Rechnung(
-                        "Sollstunden = ((${ergebnis.arbeitstage} : 7) × ${z(woche)})\n" +
+                        "Sollstunden = ((${ergebnis.kalendertage} : 7) × ${z(woche)})\n" +
                             "     − ((${z(woche)} : $teiler) × ${ergebnis.bezahlteAbwesenheitstage})",
                     )
                     Rechnung("Sollstunden = ${z(anteil)} − ${z(abzug)} = ${z(ergebnis.sollStunden)}")
